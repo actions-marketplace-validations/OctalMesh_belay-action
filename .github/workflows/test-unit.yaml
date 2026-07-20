@@ -42,7 +42,7 @@ jobs:
 
     steps:
       - name: "Setup: Checkout repository"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.0
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 1
@@ -63,7 +63,7 @@ jobs:
 
     steps:
       - name: "Setup: Checkout repository"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.0
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
@@ -71,7 +71,7 @@ jobs:
         uses: pnpm/action-setup@v6
 
       - name: "Setup: Node.js"
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: "pnpm"
